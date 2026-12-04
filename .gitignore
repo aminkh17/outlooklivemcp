@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Local state — never commit
+config.json
+tokens.json
+.env
+data/
+daemon.sock
+daemon.lock
+
+# Private working notes
+RESULTS.md
+PROBE.md

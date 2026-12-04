@@ -1,0 +1,63 @@
+{
+  "name": "outlooklivemcp",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server for a personal Outlook.com / Hotmail / Live mailbox over Microsoft Graph: mail, folders, search, drafts, contacts, and configurable senders, served by a shared on-demand daemon",
+  "bin": {
+    "outlooklivemcp": "dist/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "login": "tsx src/index.ts login",
+    "whoami": "tsx src/index.ts whoami",
+    "init": "tsx src/index.ts init",
+    "start": "node dist/index.js serve",
+    "daemon": "node dist/daemon.js",
+    "status": "node dist/index.js status",
+    "smoke": "node scripts/smoke.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "author": "aminkh17",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aminkh17/outlooklivemcp.git"
+  },
+  "homepage": "https://github.com/aminkh17/outlooklivemcp#readme",
+  "bugs": {
+    "url": "https://github.com/aminkh17/outlooklivemcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "outlook",
+    "outlook.com",
+    "hotmail",
+    "live",
+    "microsoft-graph",
+    "email",
+    "claude",
+    "opencode",
+    "drafts",
+    "daemon"
+  ]
+}
